@@ -1,7 +1,7 @@
-title: 1st workshop on Medical Video AI Assessment and Uncertainty Quantification
+title: 2nd workshop on Evaluation of Medical Video AI: From Acquisition to Performance Assessment and Synthetic Video Generation Pipelines
 description: The workshop aims to introduce regulatory science on AI-enabled devices to the ISBI community, with a particular focus on the assessment of medical video AI and uncertainty quantification. 
 
-url: https://FengYang-FDA2023.github.io/VideoAI-ISBI2026
+url: https://FengYang-FDA2023.github.io/VideoAI-ISBI2027
 # Only necessary when hosting your site in a sub-directory. Project sites hosted on GitHub Pages are the common use-case of this variable.
 baseurl: # Ex: /project-page
 paginate_path: "blog/page:num/"
