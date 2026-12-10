@@ -3,7 +3,7 @@ layout: default
 title: home
 ---
 <div class="post" style="text-align: justify;">
-  	<h3 class="pageTitle" style="color: #2c3e50;">The ISBI 2nd Workshop on Evaluation of Medical Video AI: From Acquisition to Performance Assessment and Synthetic Video Generation Pipelines </h3>
+  	<h3 class="pageTitle" style="color: #2c3e50;">The 2nd ISBI Workshop on Evaluation of Medical Video AI: From Acquisition to Performance Assessment and Synthetic Video Generation Pipelines </h3>
 
     Artificial intelligence (AI)-enabled medical devices are increasingly designed to analyze medical video and other dynamic imaging data, including endoscopy, laparoscopy and other surgical or interventional procedures, real-time ultrasound, and video-based patient monitoring. These applications introduce assessment challenges that differ substantially from conventional static-image-based tasks because device outputs may be temporal, context-dependent, and influenced by the sequence and duration of visual information. Evaluation may therefore need to consider not only frame-level performance, but also lesion- or event-level and temporal performance, such as lesion- or event-level accuracy, persistence and consistency across frames, detection delay, and false-positive burden during continuous video analysis.
     
