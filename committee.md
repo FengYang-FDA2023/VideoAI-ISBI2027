@@ -2,14 +2,11 @@
 layout: default
 title: About the workshop
 ---
----
-layout: default
-title: About the workshop
----
-<div class="post">
-    <h3 class="pageTitle" style="color: #2c3e50;">Program Committee</h3>
-    <div style="display: flex; justify-content: center; gap: 24px; flex-wrap: wrap;">
 
+<div class="post">
+    <h3 class="pageTitle" style="color: #2c3e50;">Program Committee - to be announced</h3>
+    <div style="display: flex; justify-content: center; gap: 24px; flex-wrap: wrap;">
+<!--
     <div style="text-align: center; width: 220px;">
       <strong>Dr. Si Wen</strong><br>
       OSEL/CDRH/FDA, USA
@@ -47,5 +44,8 @@ title: About the workshop
       videoai.isbi2026@gmail.com
     </a>
   </div>
+-->
+
 
 </div>
+
